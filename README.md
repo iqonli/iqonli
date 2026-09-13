@@ -73,28 +73,27 @@ void_member_s(get_member_num());
 （应该会有作用吧(¬‿¬)）
 
 
+### 部门
 
-### 成员
+我们根据我们玩的东西设置了以下部门：
 
-组长 - PerryDing
+软件 Software
 
-策划 - PerryDing
+硬件 Hardware
 
-程序 - PerryDing
+游戏 Game
 
-美工 - PerryDing
+媒体 MultiMedia
 
-音乐 - PerryDing
+音乐 Music
 
-优化 - PerryDing
+美工 Art&Design
 
-编译 - PerryDing
+文学 Literature
 
-打包 - PerryDing
+活动 Move
 
-发布 - PerryDing
-
-推广 - PerryDing
+标准 Standard
 
 
 
