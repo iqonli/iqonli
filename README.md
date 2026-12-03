@@ -22,11 +22,11 @@ IQ Online Studio是由PerryDing创建的一个虚拟工作室，主要发布一�
 
 [MoveAwayAndroid](https://github.com/iqonli/MoveAwayAndroid) - 一键清理Android设备自动在OTG存储生成的各类文件/文件夹。
 
+[PackOut](https://github.com/iqonli/PackOut) - 拆散指定的或选中的文件夹。
+
 [TooLow](https://github.com/iqonli/TooLow) - 屏幕颜色遮罩，觉得屏幕不够暗或者颜色不对的时候可以用。
 
 [VeryLow](https://github.com/iqonli/VeryLow) - 密钥制作与哈希校验。
-
-[PackOut](https://github.com/iqonli/PackOut) - 拆散指定的或选中的文件夹。
 
 [ZhangWei](https://github.com/iqonli/ZhangWei) - 简易统计、快捷输入名字的小工具。
 
