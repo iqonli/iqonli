@@ -32,7 +32,7 @@ IQ Online Studio是由PerryDing创建的一个虚拟工作室，主要发布一�
 
 #### Music & MultiMedia
 
-[MusicCard](https://github.com/iqonli/MusicCard) - 一个foobar2000的插件，一键生成当前曲目的推歌卡片，包含封面、标签和歌词。
+[MusicCard](https://github.com/iqonli/MusicCard) - 一个foobar2000的插件，一键生成当前曲目的推歌卡片，包含封面、标签和歌词。几乎已停止更新，更新主要在MusicCardX。
 
 [MusicCardX](https://github.com/iqonli/MusicCardX) - 爱来自MusicCard，由foobar2000插件移植到Flutter。你会被惊艳到的。
 
